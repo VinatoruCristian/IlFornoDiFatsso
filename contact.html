@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact si rezervari | Il Forno di Fatsso</title>
+    <meta name="description" content="Contact demonstrativ Il Forno di Fatsso, program, harta placeholder, formular de contact si formular de rezervare validate cu JavaScript.">
+    <meta property="og:title" content="Contact si rezervari | Il Forno di Fatsso">
+    <meta property="og:description" content="Rezervă demonstrativ o masă la Il Forno di Fatsso sau trimite un mesaj prin formulare validate local, fără backend.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Il Forno di Fatsso">
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/form-validation.js" defer></script>
+</head>
+<body data-page="contact">
+    <a class="skip-link" href="#main-content">Sari la conținut</a>
+
+    <header class="site-header">
+        <div class="container nav-shell">
+            <a class="brand" href="index.html" aria-label="Il Forno di Fatsso - Acasă">
+                <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                    <rect x="2" y="2" width="60" height="60" rx="14" fill="#181411"></rect>
+                    <path d="M41 9a18 18 0 1 0 0 36 15 15 0 1 1 0-36Z" fill="#e6be58"></path>
+                    <path d="M9 52 24 27l8 13 8-19 15 31Z" fill="#315b68"></path>
+                    <path class="logo-flame" d="M29 43c4-9 9-9 13-1 3 5-1 10-6 10-6 0-10-4-7-9Z" fill="#e17b45"></path>
+                </svg>
+                <span class="brand-text"><span class="brand-name">Il Forno di Fatsso</span><span class="brand-tagline">Napoli, coaptă la foc de lemne.</span></span>
+            </a>
+            <nav class="main-nav" id="main-nav" aria-label="Navigatie principala">
+                <a class="nav-link" data-page="home" href="index.html">Acasă</a>
+                <a class="nav-link" data-page="menu" href="menu.html">Meniu</a>
+                <a class="nav-link" data-page="about" href="about.html">Despre noi</a>
+                <a class="nav-link" data-page="gallery" href="gallery.html">Galerie</a>
+                <a class="nav-link" data-page="contact" href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a class="btn btn-small" href="#rezervare">Rezervă o masă</a>
+                <button class="nav-toggle" type="button" aria-label="Deschide meniul" aria-controls="main-nav" aria-expanded="false"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero">
+            <div class="container page-hero-content">
+                <p class="eyebrow">Contact si rezervari</p>
+                <h1>Ne gasesti sub lumina calda a cuptorului</h1>
+                <p>Datele de contact, harta si formularele sunt demonstrative. Validarea se face local, prin JavaScript, iar informatiile nu sunt trimise catre un server.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-grid contact-layout">
+                <div class="info-stack reveal">
+                    <article class="info-card">
+                        <h2>Detalii demonstrative</h2>
+                        <p><strong>Adresa:</strong> Via Partenope 48, Napoli Demo</p>
+                        <p><strong>Telefon:</strong> <a href="tel:+40210000000">021 000 0000</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:ciao@lunavesuviana.demo">ciao@lunavesuviana.demo</a></p>
+                    </article>
+                    <article class="info-card">
+                        <h2>Program</h2>
+                        <p>Luni - Joi: 12:00 - 22:30</p>
+                        <p>Vineri - Duminica: 12:00 - 23:00</p>
+                        <p>Ultima rezervare demonstrativa: 22:30</p>
+                    </article>
+                    <article class="info-card" id="social">
+                        <h2>Retele sociale</h2>
+                        <p>Linkuri demonstrative pentru prezentarea footerului si a paginii Contact.</p>
+                        <div class="social-links">
+                            <a href="#formular-contact">Instagram</a>
+                            <a href="#formular-contact">Facebook</a>
+                            <a href="#formular-contact">TikTok</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="image-shell map-placeholder reveal" data-title="Harta demonstrativa" role="img" aria-label="Harta demonstrativa Il Forno di Fatsso"></div>
+            </div>
+        </section>
+
+        <section class="section section-muted">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Formulare</p>
+                    <h2>Scrie-ne sau rezerva o masa</h2>
+                    <p class="lead">Ambele formulare folosesc mesaje de eroare langa campuri, aria-live si resetare dupa trimitere valida.</p>
+                </div>
+
+                <div class="forms-grid">
+                    <form class="form-card reveal" id="formular-contact" data-validate="contact" novalidate>
+                        <div>
+                            <h2>Formular de contact</h2>
+                            <p class="lead">Pentru intrebari, evenimente sau observatii demonstrative.</p>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="contact-name">Nume</label>
+                            <input id="contact-name" name="name" type="text" autocomplete="name" required>
+                            <p class="field-error" aria-live="polite"></p>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="contact-email">Email</label>
+                            <input id="contact-email" name="email" type="email" autocomplete="email" required>
+                            <p class="field-error" aria-live="polite"></p>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="contact-subject">Subiect</label>
+                            <select id="contact-subject" name="subject" required>
+                                <option value="">Alege un subiect</option>
+                                <option value="meniu">Meniu</option>
+                                <option value="eveniment">Eveniment privat</option>
+                                <option value="feedback">Feedback</option>
+                            </select>
+                            <p class="field-error" aria-live="polite"></p>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="contact-message">Mesaj</label>
+                            <textarea id="contact-message" name="message" maxlength="500" required></textarea>
+                            <p class="field-error" aria-live="polite"></p>
+                        </div>
+
+                        <label class="checkbox-field">
+                            <input id="contact-privacy" name="privacy" type="checkbox" required>
+                            Accept politica de confidentialitate demonstrativa.
+                            <span class="field-error" aria-live="polite"></span>
+                        </label>
+
+                        <p class="form-status" aria-live="polite"></p>
+                        <button class="btn" type="submit">Trimite mesajul</button>
+                    </form>
+
+                    <form class="form-card reveal" id="rezervare" data-validate="reservation" novalidate>
+                        <div>
+                            <h2>Formular de rezervare</h2>
+                            <p class="lead">Completeaza datele pentru o rezervare demonstrativa.</p>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="reservation-name">Nume</label>
+                                <input id="reservation-name" name="name" type="text" autocomplete="name" required>
+                                <p class="field-error" aria-live="polite"></p>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="reservation-phone">Telefon</label>
+                                <input id="reservation-phone" name="phone" type="tel" autocomplete="tel" required>
+                                <p class="field-error" aria-live="polite"></p>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="reservation-email">Email</label>
+                                <input id="reservation-email" name="email" type="email" autocomplete="email" required>
+                                <p class="field-error" aria-live="polite"></p>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="reservation-date">Data rezervarii</label>
+                                <input id="reservation-date" name="date" type="date" required>
+                                <p class="field-error" aria-live="polite"></p>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="reservation-time">Ora</label>
+                                <input id="reservation-time" name="time" type="time" min="12:00" max="22:30" required>
+                                <p class="field-error" aria-live="polite"></p>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="reservation-guests">Numar persoane</label>
+                                <input id="reservation-guests" name="guests" type="number" min="1" max="12" required>
+                                <p class="field-error" aria-live="polite"></p>
+                            </div>
+
+                            <div class="form-field full">
+                                <label for="reservation-message">Mesaj optional</label>
+                                <textarea id="reservation-message" name="message" maxlength="500" placeholder="Alergii, preferinte, ocazie speciala"></textarea>
+                                <p class="field-error" aria-live="polite"></p>
+                            </div>
+
+                            <label class="checkbox-field full">
+                                <input id="reservation-privacy" name="privacy" type="checkbox" required>
+                                Accept politica de confidentialitate demonstrativa.
+                                <span class="field-error" aria-live="polite"></span>
+                            </label>
+                        </div>
+
+                        <p class="form-status" aria-live="polite"></p>
+                        <button class="btn" type="submit">Trimite rezervarea</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand"><span class="footer-title">Il Forno di Fatsso</span><p>„Napoli, coaptă la foc de lemne.”</p><p>Proiect frontend static demonstrativ pentru o pizzerie napoletana premium.</p></div>
+            <div class="footer-col"><h2>Linkuri rapide</h2><a href="index.html">Acasă</a><a href="menu.html">Meniu</a><a href="about.html">Despre noi</a><a href="gallery.html">Galerie</a><a href="contact.html">Contact</a></div>
+            <div class="footer-col"><h2>Contact</h2><p>Via Partenope 48, Napoli Demo</p><a href="tel:+40210000000">021 000 0000</a><a href="mailto:ciao@lunavesuviana.demo">ciao@lunavesuviana.demo</a><p>12:00 - 23:00</p></div>
+            <div class="footer-col">
+                <h2>Newsletter demonstrativ</h2>
+                <form class="newsletter-form" novalidate>
+                    <label class="visually-hidden" for="newsletter-email-contact">Email newsletter</label>
+                    <div class="newsletter-row"><input id="newsletter-email-contact" type="email" name="newsletter-email" placeholder="email@example.com" autocomplete="email" required><button class="btn btn-small" type="submit">Abonare</button></div>
+                    <p class="newsletter-status form-status" aria-live="polite"></p>
+                </form>
+                <div class="social-links" aria-label="Retele sociale demonstrative"><a href="#social">Instagram</a><a href="#social">Facebook</a><a href="#social">TikTok</a></div>
+            </div>
+        </div>
+        <div class="container footer-bottom"><p>&copy; <span data-current-year></span> Il Forno di Fatsso. Proiect demonstrativ frontend static.</p><button class="back-to-top" type="button" aria-label="Înapoi sus">↑</button></div>
+    </footer>
+</body>
+</html>

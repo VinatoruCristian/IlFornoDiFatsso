@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie | Il Forno di Fatsso</title>
+    <meta name="description" content="Galerie responsive Il Forno di Fatsso cu filtre JavaScript, layout masonry si lightbox accesibil cu navigare din tastatura.">
+    <meta property="og:title" content="Galerie | Il Forno di Fatsso">
+    <meta property="og:description" content="Descopera atmosfera pizzeriei Il Forno di Fatsso printr-o galerie demonstrativa cu pizza, cuptor, ingrediente, interior si echipa.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Il Forno di Fatsso">
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/gallery.js" defer></script>
+</head>
+<body data-page="gallery">
+    <a class="skip-link" href="#main-content">Sari la conținut</a>
+
+    <header class="site-header">
+        <div class="container nav-shell">
+            <a class="brand" href="index.html" aria-label="Il Forno di Fatsso - Acasă">
+                <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                    <rect x="2" y="2" width="60" height="60" rx="14" fill="#181411"></rect>
+                    <path d="M41 9a18 18 0 1 0 0 36 15 15 0 1 1 0-36Z" fill="#e6be58"></path>
+                    <path d="M9 52 24 27l8 13 8-19 15 31Z" fill="#315b68"></path>
+                    <path class="logo-flame" d="M29 43c4-9 9-9 13-1 3 5-1 10-6 10-6 0-10-4-7-9Z" fill="#e17b45"></path>
+                </svg>
+                <span class="brand-text"><span class="brand-name">Il Forno di Fatsso</span><span class="brand-tagline">Napoli, coaptă la foc de lemne.</span></span>
+            </a>
+            <nav class="main-nav" id="main-nav" aria-label="Navigatie principala">
+                <a class="nav-link" data-page="home" href="index.html">Acasă</a>
+                <a class="nav-link" data-page="menu" href="menu.html">Meniu</a>
+                <a class="nav-link" data-page="about" href="about.html">Despre noi</a>
+                <a class="nav-link" data-page="gallery" href="gallery.html">Galerie</a>
+                <a class="nav-link" data-page="contact" href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a class="btn btn-small" href="contact.html#rezervare">Rezervă o masă</a>
+                <button class="nav-toggle" type="button" aria-label="Deschide meniul" aria-controls="main-nav" aria-expanded="false"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero">
+            <div class="container page-hero-content">
+                <p class="eyebrow">Galerie</p>
+                <h1>Texturi, foc si seri mediteraneene</h1>
+                <p>Galeria foloseste CSS Grid cu aspect masonry, filtre JavaScript si lightbox cu navigare prin Escape si sageti. Imaginile pot fi adaugate local in folderul assets/images.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="filter-buttons" aria-label="Filtre galerie">
+                    <button class="filter-chip" type="button" data-gallery-filter="all" aria-pressed="true">Toate</button>
+                    <button class="filter-chip" type="button" data-gallery-filter="pizza" aria-pressed="false">Pizza</button>
+                    <button class="filter-chip" type="button" data-gallery-filter="cuptor" aria-pressed="false">Cuptor</button>
+                    <button class="filter-chip" type="button" data-gallery-filter="ingrediente" aria-pressed="false">Ingrediente</button>
+                    <button class="filter-chip" type="button" data-gallery-filter="interior" aria-pressed="false">Interior</button>
+                    <button class="filter-chip" type="button" data-gallery-filter="echipa" aria-pressed="false">Echipa</button>
+                </div>
+
+                <div class="gallery-grid" aria-live="polite">
+                    <button class="gallery-item tall reveal" type="button" data-gallery-item data-category="pizza" data-image="assets/images/gallery-01.jpg" data-title="Margine leopardata" data-caption="Pizza napoletana scoasa din cuptor, cu margine aerata si aroma de lemn.">
+                        <span class="image-shell optional-image" data-image="assets/images/gallery-01.jpg" data-title="Margine leopardata" data-alt="Pizza napoletana cu margine leopardata"><span class="gallery-caption"><strong>Margine leopardata</strong><span>Pizza</span></span></span>
+                    </button>
+                    <button class="gallery-item wide reveal" type="button" data-gallery-item data-category="cuptor" data-image="assets/images/gallery-02.jpg" data-title="Flacara de 450°C" data-caption="Cuptor cu lemne, piatra incinsa si reflexii portocalii.">
+                        <span class="image-shell optional-image" data-image="assets/images/gallery-02.jpg" data-title="Flacara de 450°C" data-alt="Cuptor cu lemne aprins"><span class="gallery-caption"><strong>Flacara de 450°C</strong><span>Cuptor</span></span></span>
+                    </button>
+                    <button class="gallery-item reveal" type="button" data-gallery-item data-category="ingrediente" data-image="assets/images/gallery-03.jpg" data-title="Ingrediente italiene" data-caption="Rosii, busuioc, mozzarella si ulei de masline pregatite pentru serviciu.">
+                        <span class="image-shell optional-image" data-image="assets/images/gallery-03.jpg" data-title="Ingrediente italiene" data-alt="Ingrediente italiene proaspete"><span class="gallery-caption"><strong>Ingrediente italiene</strong><span>Ingrediente</span></span></span>
+                    </button>
+                    <button class="gallery-item reveal" type="button" data-gallery-item data-category="interior" data-image="assets/images/gallery-04.jpg" data-title="Sala de seara" data-caption="Interior cald, ceramica turcoaz si mese pregatite pentru oaspeti.">
+                        <span class="image-shell optional-image" data-image="assets/images/gallery-04.jpg" data-title="Sala de seara" data-alt="Interior mediteraneean"><span class="gallery-caption"><strong>Sala de seara</strong><span>Interior</span></span></span>
+                    </button>
+                    <button class="gallery-item reveal" type="button" data-gallery-item data-category="echipa" data-image="assets/images/gallery-05.jpg" data-title="Pizzaiolo la lucru" data-caption="Aluat intins manual pe masa presarata cu faina.">
+                        <span class="image-shell optional-image" data-image="assets/images/gallery-05.jpg" data-title="Pizzaiolo la lucru" data-alt="Pizzaiolo intinde aluatul"><span class="gallery-caption"><strong>Pizzaiolo la lucru</strong><span>Echipa</span></span></span>
+                    </button>
+                    <button class="gallery-item wide reveal" type="button" data-gallery-item data-category="pizza" data-image="assets/images/gallery-06.jpg" data-title="Masa cu retete" data-caption="Selectie de pizze napoletane pregatite pentru degustare.">
+                        <span class="image-shell optional-image" data-image="assets/images/gallery-06.jpg" data-title="Masa cu retete" data-alt="Selectie de pizze napoletane"><span class="gallery-caption"><strong>Masa cu retete</strong><span>Pizza</span></span></span>
+                    </button>
+                    <button class="gallery-item tall reveal" type="button" data-gallery-item data-category="ingrediente" data-image="assets/images/gallery-07.jpg" data-title="Lamai si faina" data-caption="Accente de lamaie, faina fina si ierburi mediteraneene.">
+                        <span class="image-shell optional-image" data-image="assets/images/gallery-07.jpg" data-title="Lamai si faina" data-alt="Lamai, faina si ierburi"><span class="gallery-caption"><strong>Lamai si faina</strong><span>Ingrediente</span></span></span>
+                    </button>
+                    <button class="gallery-item reveal" type="button" data-gallery-item data-category="interior" data-image="assets/images/gallery-08.jpg" data-title="Ceramica mediteraneeana" data-caption="Detalii decorative inspirate de Napoli si de coasta sudului italian.">
+                        <span class="image-shell optional-image" data-image="assets/images/gallery-08.jpg" data-title="Ceramica mediteraneeana" data-alt="Ceramica mediteraneeana"><span class="gallery-caption"><strong>Ceramica mediteraneeana</strong><span>Interior</span></span></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-title">
+        <div class="lightbox-dialog">
+            <button class="lightbox-close" type="button" data-lightbox-close aria-label="Inchide galeria">×</button>
+            <button class="icon-button lightbox-nav lightbox-prev" type="button" data-lightbox-prev aria-label="Imaginea anterioara">‹</button>
+            <button class="icon-button lightbox-nav lightbox-next" type="button" data-lightbox-next aria-label="Imaginea urmatoare">›</button>
+            <div class="lightbox-media" data-lightbox-media></div>
+            <div class="lightbox-copy">
+                <p class="eyebrow" data-lightbox-position>1 / 8</p>
+                <h2 id="lightbox-title" data-lightbox-title>Galerie</h2>
+                <p data-lightbox-caption></p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand"><span class="footer-title">Il Forno di Fatsso</span><p>„Napoli, coaptă la foc de lemne.”</p><p>Proiect frontend static demonstrativ pentru o pizzerie napoletana premium.</p></div>
+            <div class="footer-col"><h2>Linkuri rapide</h2><a href="index.html">Acasă</a><a href="menu.html">Meniu</a><a href="about.html">Despre noi</a><a href="gallery.html">Galerie</a><a href="contact.html">Contact</a></div>
+            <div class="footer-col"><h2>Contact</h2><p>Via Partenope 48, Napoli Demo</p><a href="tel:+40210000000">021 000 0000</a><a href="mailto:ciao@lunavesuviana.demo">ciao@lunavesuviana.demo</a><p>12:00 - 23:00</p></div>
+            <div class="footer-col">
+                <h2>Newsletter demonstrativ</h2>
+                <form class="newsletter-form" novalidate>
+                    <label class="visually-hidden" for="newsletter-email-gallery">Email newsletter</label>
+                    <div class="newsletter-row"><input id="newsletter-email-gallery" type="email" name="newsletter-email" placeholder="email@example.com" autocomplete="email" required><button class="btn btn-small" type="submit">Abonare</button></div>
+                    <p class="newsletter-status form-status" aria-live="polite"></p>
+                </form>
+                <div class="social-links" aria-label="Retele sociale demonstrative"><a href="contact.html#social">Instagram</a><a href="contact.html#social">Facebook</a><a href="contact.html#social">TikTok</a></div>
+            </div>
+        </div>
+        <div class="container footer-bottom"><p>&copy; <span data-current-year></span> Il Forno di Fatsso. Proiect demonstrativ frontend static.</p><button class="back-to-top" type="button" aria-label="Înapoi sus">↑</button></div>
+    </footer>
+</body>
+</html>

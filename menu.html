@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meniu | Il Forno di Fatsso</title>
+    <meta name="description" content="Meniul Il Forno di Fatsso cu pizza classica, speciale, bianca, antipasti, deserturi si bauturi, filtrare JavaScript si modal pentru detalii.">
+    <meta property="og:title" content="Meniu | Il Forno di Fatsso">
+    <meta property="og:description" content="Exploreaza meniul demonstrativ Il Forno di Fatsso cu filtre, cautare, sortare si detalii pentru fiecare produs.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Il Forno di Fatsso">
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/menu.js" defer></script>
+</head>
+<body data-page="menu">
+    <a class="skip-link" href="#main-content">Sari la conținut</a>
+
+    <header class="site-header">
+        <div class="container nav-shell">
+            <a class="brand" href="index.html" aria-label="Il Forno di Fatsso - Acasă">
+                <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                    <rect x="2" y="2" width="60" height="60" rx="14" fill="#181411"></rect>
+                    <path d="M41 9a18 18 0 1 0 0 36 15 15 0 1 1 0-36Z" fill="#e6be58"></path>
+                    <path d="M9 52 24 27l8 13 8-19 15 31Z" fill="#315b68"></path>
+                    <path class="logo-flame" d="M29 43c4-9 9-9 13-1 3 5-1 10-6 10-6 0-10-4-7-9Z" fill="#e17b45"></path>
+                </svg>
+                <span class="brand-text"><span class="brand-name">Il Forno di Fatsso</span><span class="brand-tagline">Napoli, coaptă la foc de lemne.</span></span>
+            </a>
+            <nav class="main-nav" id="main-nav" aria-label="Navigatie principala">
+                <a class="nav-link" data-page="home" href="index.html">Acasă</a>
+                <a class="nav-link" data-page="menu" href="menu.html">Meniu</a>
+                <a class="nav-link" data-page="about" href="about.html">Despre noi</a>
+                <a class="nav-link" data-page="gallery" href="gallery.html">Galerie</a>
+                <a class="nav-link" data-page="contact" href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a class="btn btn-small" href="contact.html#rezervare">Rezervă o masă</a>
+                <button class="nav-toggle" type="button" aria-label="Deschide meniul" aria-controls="main-nav" aria-expanded="false">
+                    <span class="nav-toggle-bars" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero">
+            <div class="container page-hero-content">
+                <p class="eyebrow">Meniu interactiv</p>
+                <h1>Meniu Il Forno di Fatsso</h1>
+                <p>Cauta dupa nume sau ingrediente, filtreaza dupa categorie, optiuni vegetariene sau preparate picante si sorteaza dupa pret. Produsele sunt generate din JavaScript, fara backend.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="filters-panel" aria-label="Filtre meniu">
+                    <div class="filter-row">
+                        <div class="filter-field search-field">
+                            <label for="menu-search">Cauta in meniu</label>
+                            <input id="menu-search" type="search" placeholder="ex: fistic, lamaie, picant" data-menu-search autocomplete="off">
+                        </div>
+                        <div class="filter-field">
+                            <label for="menu-sort">Sortare</label>
+                            <select id="menu-sort" data-sort-products>
+                                <option value="default">Ordine recomandata</option>
+                                <option value="price-asc">Pret crescator</option>
+                                <option value="price-desc">Pret descrescator</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="filter-buttons" aria-label="Categorii produse">
+                        <button class="filter-chip" type="button" data-category-filter="all" aria-pressed="true">Toate</button>
+                        <button class="filter-chip" type="button" data-category-filter="classica" aria-pressed="false">Pizza Classica</button>
+                        <button class="filter-chip" type="button" data-category-filter="speciale" aria-pressed="false">Pizza Speciale</button>
+                        <button class="filter-chip" type="button" data-category-filter="bianca" aria-pressed="false">Pizza Bianca</button>
+                        <button class="filter-chip" type="button" data-category-filter="antipasti" aria-pressed="false">Antipasti</button>
+                        <button class="filter-chip" type="button" data-category-filter="deserturi" aria-pressed="false">Deserturi</button>
+                        <button class="filter-chip" type="button" data-category-filter="bauturi" aria-pressed="false">Băuturi</button>
+                    </div>
+                    <div class="filter-row">
+                        <label class="checkbox-field">
+                            <input type="checkbox" data-filter-vegetarian>
+                            Doar vegetariene
+                        </label>
+                        <label class="checkbox-field">
+                            <input type="checkbox" data-filter-spicy>
+                            Doar picante
+                        </label>
+                        <button class="btn btn-outline btn-small" type="button" data-reset-filters>Resetează filtrele</button>
+                    </div>
+                </div>
+
+                <div class="results-line">
+                    <p data-results-count aria-live="polite">0 rezultate</p>
+                    <p>Click pe „Detalii” pentru ingredientele si alergenii fiecarui produs.</p>
+                </div>
+
+                <div class="empty-state" data-empty-state aria-live="polite">
+                    Nu există produse pentru filtrele alese. Resetează filtrele sau caută alt ingredient.
+                </div>
+
+                <div class="card-grid" data-products-grid aria-live="polite"></div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" data-product-modal role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="product-modal-title">
+        <div class="modal-dialog">
+            <button class="modal-close" type="button" data-modal-close aria-label="Inchide detaliile produsului">×</button>
+            <div data-product-modal-content></div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand"><span class="footer-title">Il Forno di Fatsso</span><p>„Napoli, coaptă la foc de lemne.”</p><p>Proiect frontend static demonstrativ pentru o pizzerie napoletana premium.</p></div>
+            <div class="footer-col"><h2>Linkuri rapide</h2><a href="index.html">Acasă</a><a href="menu.html">Meniu</a><a href="about.html">Despre noi</a><a href="gallery.html">Galerie</a><a href="contact.html">Contact</a></div>
+            <div class="footer-col"><h2>Contact</h2><p>Via Partenope 48, Napoli Demo</p><a href="tel:+40210000000">021 000 0000</a><a href="mailto:ciao@lunavesuviana.demo">ciao@lunavesuviana.demo</a><p>12:00 - 23:00</p></div>
+            <div class="footer-col">
+                <h2>Newsletter demonstrativ</h2>
+                <form class="newsletter-form" novalidate>
+                    <label class="visually-hidden" for="newsletter-email-menu">Email newsletter</label>
+                    <div class="newsletter-row"><input id="newsletter-email-menu" type="email" name="newsletter-email" placeholder="email@example.com" autocomplete="email" required><button class="btn btn-small" type="submit">Abonare</button></div>
+                    <p class="newsletter-status form-status" aria-live="polite"></p>
+                </form>
+                <div class="social-links" aria-label="Retele sociale demonstrative"><a href="contact.html#social">Instagram</a><a href="contact.html#social">Facebook</a><a href="contact.html#social">TikTok</a></div>
+            </div>
+        </div>
+        <div class="container footer-bottom"><p>&copy; <span data-current-year></span> Il Forno di Fatsso. Proiect demonstrativ frontend static.</p><button class="back-to-top" type="button" aria-label="Înapoi sus">↑</button></div>
+    </footer>
+</body>
+</html>
